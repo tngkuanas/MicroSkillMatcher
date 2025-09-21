@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pandas
+sentence-transformers
+transformers
+torch
+datasets
+keras
+tensorflow
